@@ -1,7 +1,10 @@
+"""Ohtuvarasto.
+"""
 from varasto import Varasto
 
-
 def main():
+    """Ohtuvarasto-ohjelman pääohjelma."""
+
     mehua = Varasto(100.0)
     olutta = Varasto(100.0, 20.2)
 
