@@ -20,10 +20,12 @@ disable=raw-checker-failed,
 [FORMAT]
 
 max-line-length=80
-indent-after-parent=4
+indent-string='    '
 
 [REFACTORING]
 
 max-nested-blocks=2
 
 [DESIGN]
+
+max-statements=20
