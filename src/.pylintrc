@@ -19,7 +19,7 @@ disable=raw-checker-failed,
 
 [FORMAT]
 
-max-line-length=80
+max-line-length=20
 indent-after-parent=4
 
 [REFACTORING]
